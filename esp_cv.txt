@@ -4,7 +4,7 @@ Programador de Gameplay y Sistemas en Unity
 
 nachocastro62@gmail.com | +54 9 11 2326-8947 | Ciudad Autónoma de Buenos Aires, Argentina (UTC-3) | Disponible para trabajo remoto, por contrato o en relación de dependencia
 
-Portafolio: ignaciomode.github.io/Ignacio-Castro-Portfolio | LinkedIn: linkedin.com/in/ignacio-castro-847744235
+Portafolio: ignaciomode.github.io/Ignacio-Castro-Portfolio | LinkedIn: linkedin.com/in/ignacio-castro-847744235 | itch.io: ignaciomode.itch.io
 
 Resumen profesional
 
@@ -12,7 +12,7 @@ Programador de gameplay y sistemas en Unity con más de 5 años de experiencia t
 
 Experiencia laboral
 
-Programador Líder
+Fundador y Programador Líder
 
 Barely Clown Studios, Cthulhu’s Eldritch Kitchen (Unity, próximo lanzamiento en Steam) | Mayo 2026 a la actualidad
 
