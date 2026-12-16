@@ -1,61 +1,79 @@
-IGNACIO MANUEL CASTRO
-nachocastro62@gmail.com | +54 9 1123268947 | Ciudad Autónoma de Buenos Aires, Argentina
-Portafolio: https://ignaciomode.github.io/Ignacio-Castro-Portfolio/
+Ignacio Manuel Castro
 
-RESUMEN PROFESIONAL
-Programador de software y diseñador de entornos virtuales con 5+ años de experiencia técnica en desarrollo de videojuegos, software de capacitación, mantenimiento de sistemas y educación. Competente en C#, Python, Lua, Unity, Unreal Engine 5 y gestión de bases de datos. Trayectoria comprobada desarrollando aplicaciones interactivas, software de capacitación para instituciones gubernamentales y mentoría estudiantil. Buscando aprovechar experiencia técnica y habilidades de resolución de problemas en un rol desafiante de desarrollo.
+Programador de Gameplay y Sistemas en Unity
 
-EXPERIENCIA LABORAL
-Desarrollador de Software de Capacitación y Enseñanza
-Junio 2026 – Presente | Armada Argentina
-Desarrollando software de capacitación y enseñanza para la Armada Argentina en equipo colaborativo de 3 desarrolladores
-Creé aplicaciones de capacitación interactivas utilizando Unity para apoyar iniciativas educativas militares
-Contribuí al software de capacitación crítico con énfasis en experiencia de usuario y accesibilidad
-Instructor de Programación
-Junio 2026 | Instituto Inmaculada Concepción de Almagro
-Enseñé a más de 30 estudiantes de secundaria fundamentos de programación en Python y Visual Basic
-Desarrollé y entregué contenido de lecciones atractivas para curso intensivo de una semana de programación
-Proporcioné orientación práctica a estudiantes en conceptos de programación orientada a objetos y aplicación práctica
+nachocastro62@gmail.com | +54 9 11 2326-8947 | Ciudad Autónoma de Buenos Aires, Argentina (UTC-3) | Disponible para trabajo remoto, por contrato o en relación de dependencia
+
+Portafolio: ignaciomode.github.io/Ignacio-Castro-Portfolio | LinkedIn: linkedin.com/in/ignacio-castro-847744235
+
+Resumen profesional
+
+Programador de gameplay y sistemas en Unity con más de 5 años de experiencia técnica. Programador Líder de Cthulhu’s Eldritch Kitchen, un próximo lanzamiento en Steam, a cargo de su arquitectura base, su IA y sus sistemas de progresión. Además desarrolla simuladores de maniobra de buques en tiempo real con Unity 6 HDRP para la Armada Argentina. Dominio de C#, Python y Lua, con foco en arquitecturas mantenibles y testeables: inyección de dependencias, máquinas de estados finitos y diseño orientado a datos. Experiencia docente en diseño y programación de videojuegos, con más de 50 estudiantes formados.
+
+Experiencia laboral
+
+Programador Líder
+
+Barely Clown Studios, Cthulhu’s Eldritch Kitchen (Unity, próximo lanzamiento en Steam) | Mayo 2026 a la actualidad
+
+-   Dirección técnica y desarrollo del código del proyecto, desde la arquitectura base hasta las funcionalidades de lanzamiento.
+-   Diseño de una arquitectura sin singletons basada en inyección de dependencias, datos con ScriptableObjects y carga de escenas aditiva y asíncrona.
+-   Desarrollo de la IA de clientes, ayudantes y jefes, incluyendo gestión de filas, comportamiento de multitudes y combates contra jefes por oleadas.
+-   Diseño de un sistema modular de eventos (combates contra jefes, ataques de ratas, un laberinto) cargados de forma aditiva sobre la escena principal.
+-   Integración con Steam y sus logros, y desarrollo de un árbol de mejoras con una herramienta de visualización propia para el editor y métricas de balance dentro del juego.
+
+Desarrollador de Software de Simulación y Capacitación
+
+Armada Argentina | Marzo 2026 a la actualidad
+
+-   Desarrollo de simuladores de maniobra de buques en tiempo real con Unity 6 HDRP, con alrededor de 70 tipos de buques, apoyado en un pipeline automatizado de configuración de buques desarrollado en equipo.
+-   Desarrollo de renderizado de agua y estela de buques en HDRP que se mantiene por encima de 60 FPS con más de 10 buques en PC de gama baja.
+-   Implementación de sesiones en red entre instructor y cursantes, con gestión de ejercicios, editor de escenarios y marcas de navegación en el entorno.
+-   Diseño y desarrollo de un sistema de análisis de sesiones para un juego de guerra naval comercial (Lua y Python), que genera mapas y reproducciones animadas para el debriefing de instructores.
+
+Instructor de Programación y Diseño de Videojuegos
+
+Instituto Inmaculada Concepción de Almagro | Instructor de Programación, junio 2026
+
+Escuela Da Vinci | Ayudante de Cátedra, agosto 2023 a diciembre 2025; Profesor Suplente de Diseño de Niveles, agosto 2024 a junio 2025
+
+-   Dictado de un curso intensivo de una semana de fundamentos de Python y Visual Basic para más de 30 estudiantes de secundaria, incluida la preparación de todo el material.
+-   Planificación y dictado de clases de diseño de niveles para grupos de más de 20 estudiantes, y evaluación de su progreso.
+-   Apoyo en el dictado de materias de diseño y programación de videojuegos en C# y Unity, y tutorías individuales para estudiantes.
+
 Diseñador de Niveles
-Febrero 2025 – Diciembre 2025 | Proyecto Actual
-Diseñé e implementé diseños de niveles atractivos para juego móvil, optimizando el flujo de juego y progresión del usuario
-Realicé pruebas de control de calidad e identifiqué problemas críticos de juego, mejorando la experiencia general del usuario
-Colaboré con equipo de desarrollo para diseñar y refinar mecánicas de juego, contribuyendo a sistemas de juego central
-Profesor Sustituto de Diseño de Niveles
-Agosto 2024 – Junio 2025 | Escuela Da vinci
-Desarrollé y entregué planes de lecciones atractivos para cursos de diseño de juegos a 20+ estudiantes
-Cubrí ausencias de instructores mientras mantenía continuidad educativa y logros de aprendizaje estudiantil
-Evalué el progreso estudiantil y proporcioné retroalimentación constructiva para apoyar el desarrollo de habilidades
-Asistente de Cátedra – Diseño y Programación de Videojuegos
-Agosto 2023 – Diciembre 2025 | Escuela Da vinci
-Asistí en la planificación y entrega del currículo para cursos de diseño y programación de videojuegos
-Proporcioné mentoría uno a uno a estudiantes con dificultades de aprendizaje, mejorando comprensión y retención
-Demostré competencia en C#, Unity y fundamentos de desarrollo de videojuegos
-Cajero y Especialista en Mantenimiento de Sistemas
-Mayo 2019 – Septiembre 2022 | Quesería Saint Germain
-Administré operaciones diarias de caja y transacciones de clientes con precisión del 100%
-Mantuve y resolví problemas de software comercial y equipos POS, minimizando tiempo de inactividad
-Administré cuentas comerciales e inventario, apoyando operaciones administrativas
 
-FORMACIÓN ACADÉMICA
-Diseñador y Programador de Simuladores Virtuales
-Escuela Da vinci de Arte Multimedia | Marzo 2021 – Marzo 2025
-Bachillerato con Orientación en Informática
-Instituto Virginio F. Grego | Marzo 2015 – Diciembre 2020
-Estudios de Idioma Francés (Nivel B1)
-Allianz Français de Buenos Aires | Abril 2019 – Septiembre 2023
+ShooterDimension | Febrero 2025 a diciembre 2025
 
-HABILIDADES Y COMPETENCIAS
-Desarrollo de Videojuegos:
-C#, Unity, Unreal Engine 5 (Blueprints), Diseño de Niveles, Diseño de Mecánicas
-Programación:
-C#, Python, Lua, HTML, CSS, Visual Basic, SQL
-Software y Herramientas:
-Microsoft Office, Git, Sistemas SAP, Principios de Arte 3D
-Adicionales:
-Atención al cliente, Mantenimiento de sistemas, Control de calidad, Apoyo educativo
+-   Diseño e implementación de niveles para un juego móvil, optimizando el flujo de juego y la progresión del jugador.
+-   Pruebas de control de calidad y participación en el diseño y ajuste de las mecánicas principales.
 
-IDIOMAS
-Español: Nativo
-Inglés: C1 (Avanzado)
-Francés: B1 (Intermedio)
+Cajero y Mantenimiento de Sistemas, Quesería Saint Germain | Mayo 2019 a septiembre 2022. Mantenimiento de sistemas de punto de venta y software comercial.
+
+Habilidades técnicas
+
+Sistemas de Unity: Jobs System, Burst, colecciones nativas, Input System, arquitectura con ScriptableObjects, sesiones multijugador, agua en HDRP
+
+Arquitectura: inyección de dependencias, máquinas de estados finitos, MVC, object pooling, pruebas con NUnit
+
+Motores: Unity 6 (HDRP, URP), Unreal Engine 5 (Blueprints)
+
+Lenguajes: C#, Python, Lua, SQL, Visual Basic, HTML, CSS
+
+Diseño: diseño de niveles, diseño de mecánicas, control de calidad
+
+Herramientas: Git, Jira, Trello, PyInstaller, Tkinter, Leaflet.js
+
+Simulación: simulación de maniobra de buques, NMEA 0183, scripting en Lua para juegos de guerra navales
+
+Formación académica
+
+Diseñador y Programador de Simuladores Virtuales, Escuela Da Vinci de Arte Multimedia | Marzo 2021 a marzo 2025
+
+Bachiller con Orientación en Informática, Instituto Virginio F. Grego | Marzo 2015 a diciembre 2020
+
+Estudios de idioma francés (B1), Alliance Française de Buenos Aires | Abril 2019 a septiembre 2023
+
+Idiomas
+
+Español: nativo | Inglés: C1 (avanzado) | Francés: B1 (intermedio)

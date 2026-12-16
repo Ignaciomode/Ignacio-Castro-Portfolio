@@ -1,61 +1,79 @@
-IGNACIO MANUEL CASTRO
-nachocastro62@gmail.com | +54 9 1123268947 | Buenos Aires, Argentina
-Portfolio: https://ignaciomode.github.io/Ignacio-Castro-Portfolio/
+Ignacio Manuel Castro
 
-PROFESSIONAL SUMMARY
-Software programmer and virtual environment designer with 5+ years of technical experience in game development, training software, system maintenance, and education. Proficient in C#, Python, Lua, Unity, Unreal Engine 5, and database management. Proven track record developing interactive applications, training software for government institutions, and mentoring students. Seeking to leverage technical expertise and problem-solving skills in a challenging development role.
+Unity Gameplay and Systems Programmer
 
-PROFESSIONAL EXPERIENCE
-Training & Teaching Software Developer
-June 2026 – Present | Argentine Navy (Armada Argentina)
-Developing training and teaching software for Argentine Navy in collaborative team of 3 developers
-Built interactive training applications using Unity to support military educational initiatives
-Contributed to mission-critical training software with emphasis on user experience and accessibility
-Programming Instructor
-June 2026 | Instituto Inmaculada Concepción de Almagro
-Instructed 30+ high school students in Python and Visual Basic programming fundamentals
-Developed and delivered engaging lesson content for intensive one-week programming course
-Provided hands-on guidance to students in object-oriented programming concepts and practical application
+nachocastro62@gmail.com | +54 9 11 2326-8947 | Buenos Aires, Argentina (UTC-3) | Open to remote, contract and full-time roles
+
+Portfolio: ignaciomode.github.io/Ignacio-Castro-Portfolio | LinkedIn: linkedin.com/in/ignacio-castro-847744235
+
+Professional summary
+
+Unity gameplay and systems programmer with 5+ years of technical experience. Lead Programmer on Cthulhu’s Eldritch Kitchen, an upcoming Steam title, responsible for its core architecture, AI and progression systems. Also develops real-time ship-handling training simulators in Unity 6 HDRP for the Argentine Navy. Proficient in C#, Python and Lua, with a strong focus on maintainable, testable architecture: dependency injection, finite state machines and data-driven design. Experienced instructor in game design and programming, having taught 50+ students.
+
+Work experience
+
+Lead Programmer
+
+Barely Clown Studios, Cthulhu’s Eldritch Kitchen (Unity, upcoming Steam title) | May 2026 to present
+
+-   Led technical direction and development of the codebase, from core architecture to release features.
+-   Architected a singleton-free codebase based on dependency injection, ScriptableObject-driven data and additive, asynchronous scene loading.
+-   Developed AI for customers, helpers and bosses, including queue management, crowd behavior and multi-wave boss encounters.
+-   Designed a modular event system (boss fights, rat attacks, a maze) loaded additively into the main scene.
+-   Integrated Steam and its achievements, and built an upgrade skill tree with a custom editor visualization tool and in-game balancing telemetry.
+
+Simulation and Training Software Developer
+
+Argentine Navy (Armada Argentina) | March 2026 to present
+
+-   Develop real-time ship-handling training simulators in Unity 6 HDRP covering around 70 ship types, supported by an automated ship setup pipeline built with the team.
+-   Develop HDRP water rendering and ship wake effects that stay above 60 FPS with more than 10 ships on low-end PCs.
+-   Implement networked instructor and trainee sessions, including exercise hosting, a scenario editor and in-world navigation markers.
+-   Designed and built a session analysis pipeline for a commercial naval wargame (Lua and Python) that produces maps and animated replays for instructor debriefs.
+
+Programming and Game Design Instructor
+
+Instituto Inmaculada Concepción de Almagro | Programming Instructor, June 2026
+
+Escuela Da Vinci | Teaching Assistant, August 2023 to December 2025; Substitute Level Design Teacher, August 2024 to June 2025
+
+-   Delivered an intensive one-week course in Python and Visual Basic fundamentals to 30+ high school students, including all course materials.
+-   Planned and delivered level design classes for groups of 20+ students and assessed their progress.
+-   Supported game design and programming courses in C# and Unity, and mentored students one on one.
+
 Level Designer
-February 2025 – December 2025 | Current Project
-Designed and implemented engaging level layouts for mobile game, optimizing gameplay flow and user progression
-Conducted quality assurance testing and identified critical gameplay issues, improving overall user experience
-Collaborated with development team to design and refine game mechanics, contributing to core gameplay systems
-Substitute Level Design Teacher
-August 2024 – June 2025 | Escuela Da vinci
-Developed and delivered engaging lesson plans for game design courses to 20+ students
-Covered for absent instructors while maintaining educational continuity and student learning outcomes
-Evaluated student progress and provided constructive feedback to support skill development
-Teaching Assistant – Game Design & Programming
-August 2023 – December 2025| Escuela Da vinci
-Assisted in curriculum planning and delivery for game design and programming courses
-Provided one-on-one mentoring to students with learning challenges, improving comprehension and retention
-Demonstrated proficiency in C#, Unity, and game development fundamentals
-Cashier & System Maintenance Specialist
-May 2019 – September 2022 | Quesería Saint Germain
-Managed daily cash operations and customer transactions with 100% accuracy
-Maintained and troubleshooted business software systems and POS equipment, minimizing downtime
-Managed business accounts and inventory, supporting administrative operations
 
-EDUCATION
-Designer & Programmer of Virtual Simulators
-Escuela Da Vinci de Arte Multimedia | March 2021 – March 2025
-High School Diploma – Information Technology
-Instituto Virginio F. Grego | March 2015 – December 2020
-French Language Studies (B1 Level)
-Allianz Français de Buenos Aires | April 2019 – September 2023
+ShooterDimension | February 2025 to December 2025
 
-SKILLS & COMPETENCIES
-Game Development:
-C#, Unity, Unreal Engine 5 (Blueprints), Level Design, Mechanics Design
-Programming:
-C#, Python, Lua, HTML, CSS, Visual Basic, SQL
-Software & Tools:
-Microsoft Office, Git, SAP systems, 3D Art principles
-Additional:
-Customer service, System maintenance, Quality assurance, Educational support
+-   Designed and implemented levels for a mobile game, optimizing gameplay flow and player progression.
+-   Conducted QA testing and contributed to the design and refinement of core mechanics.
 
-LANGUAGES
-Spanish: Native
-English: C1 (Advanced)
-French: B1 (Intermediate)
+Cashier and Systems Maintenance, Quesería Saint Germain | May 2019 to September 2022. Maintained point-of-sale systems and business software.
+
+Technical skills
+
+Unity systems: Jobs System, Burst, native collections, Input System, ScriptableObject architecture, multiplayer sessions, HDRP water
+
+Architecture: dependency injection, finite state machines, MVC, object pooling, NUnit testing
+
+Engines: Unity 6 (HDRP, URP), Unreal Engine 5 (Blueprints)
+
+Languages: C#, Python, Lua, SQL, Visual Basic, HTML, CSS
+
+Design: level design, game mechanics design, QA testing
+
+Tools: Git, Jira, Trello, PyInstaller, Tkinter, Leaflet.js
+
+Simulation: ship-handling simulation, NMEA 0183, naval wargame scripting in Lua
+
+Education
+
+Designer and Programmer of Virtual Simulators, Escuela Da Vinci de Arte Multimedia | March 2021 to March 2025
+
+High School Diploma, Information Technology track, Instituto Virginio F. Grego | March 2015 to December 2020
+
+French language studies (B1), Alliance Française de Buenos Aires | April 2019 to September 2023
+
+Languages
+
+Spanish: native | English: C1 (advanced) | French: B1 (intermediate)
