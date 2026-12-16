@@ -56,13 +56,13 @@ Sistemas de Unity: Jobs System, Burst, colecciones nativas, Input System, arquit
 
 Arquitectura: inyección de dependencias, máquinas de estados finitos, MVC, object pooling, pruebas con NUnit
 
-Motores: Unity 6 (HDRP, URP), Unreal Engine 5 (Blueprints)
+Motores: Unity 6 (HDRP, URP, compilación para Android), Unreal Engine 5 (Blueprints)
 
 Lenguajes: C#, Python, Lua, SQL, Visual Basic, HTML, CSS
 
 Diseño: diseño de niveles, diseño de mecánicas, control de calidad
 
-Herramientas: Git, Jira, Trello, PyInstaller, Tkinter, Leaflet.js
+Herramientas: Git, Jira, Trello, Inkle (diálogos con ink), PyInstaller, Tkinter, Leaflet.js
 
 Simulación: simulación de maniobra de buques, NMEA 0183, scripting en Lua para juegos de guerra navales
 

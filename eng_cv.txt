@@ -56,13 +56,13 @@ Unity systems: Jobs System, Burst, native collections, Input System, ScriptableO
 
 Architecture: dependency injection, finite state machines, MVC, object pooling, NUnit testing
 
-Engines: Unity 6 (HDRP, URP), Unreal Engine 5 (Blueprints)
+Engines: Unity 6 (HDRP, URP, Android builds), Unreal Engine 5 (Blueprints)
 
 Languages: C#, Python, Lua, SQL, Visual Basic, HTML, CSS
 
 Design: level design, game mechanics design, QA testing
 
-Tools: Git, Jira, Trello, PyInstaller, Tkinter, Leaflet.js
+Tools: Git, Jira, Trello, Inkle (ink dialogue scripting), PyInstaller, Tkinter, Leaflet.js
 
 Simulation: ship-handling simulation, NMEA 0183, naval wargame scripting in Lua
 
