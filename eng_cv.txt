@@ -14,9 +14,9 @@ Work experience
 
 Founder and Lead Programmer
 
-Barely Clown Studios, Cthulhu’s Eldritch Kitchen (Unity, upcoming Steam title) | May 2026 to present
+Barely Clown Studios | May 2026 to present
 
--   Led technical direction and development of the codebase, from core architecture to release features.
+-   Founded Barely Clown Studios, the indie studio developing Cthulhu’s Eldritch Kitchen (Unity, upcoming Steam title), and led technical direction and development of the game’s codebase, from core architecture to release features.
 -   Architected a singleton-free codebase based on dependency injection, ScriptableObject-driven data and additive, asynchronous scene loading.
 -   Developed AI for customers, helpers and bosses, including queue management, crowd behavior and multi-wave boss encounters.
 -   Designed a modular event system (boss fights, rat attacks, a maze) loaded additively into the main scene.
